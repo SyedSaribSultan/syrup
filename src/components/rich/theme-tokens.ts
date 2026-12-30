@@ -12,7 +12,7 @@ export const LIGHT_TOKENS: Readonly<ThemeTokens> = Object.freeze({
   mono: '"Google Sans Code", ui-monospace, monospace',
   ink: "#0f0e0c",
   ink2: "#605f5c",
-  muted: "rgba(15, 14, 12, 0.5)",
+  muted: "rgba(15, 14, 12, 0.58)",
   line: "#e4e4e1",
   line2: "#d4d3d0",
   surface: "#f7f7f4",
