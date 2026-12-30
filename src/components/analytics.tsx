@@ -3,19 +3,15 @@
 import posthog from "posthog-js"
 import { useEffect } from "react"
 
-type AnalyticsUser = { id: string; admin: boolean; email: string | null; name: string | null }
+type AnalyticsUser = { id: string }
 
 /**
- * Ties the PostHog browser client to the signed-in user (stable account id, plus email and name for the person
- * profile) and applies the user's opt-out. Signing out (no user on a page after one was identified) resets PostHog
+ * Ties the PostHog browser client to the signed-in user (stable account id only, never a name or email) and applies the user's opt-out. Signing out (no user on a page after one was identified) resets PostHog
  * so the next person on this browser is a new anonymous visitor. Initialisation happens in
  * src/instrumentation-client.ts before React mounts.
  */
 export function Analytics({ user }: { user: AnalyticsUser | null }) {
   const id = user?.id
-  const admin = user?.admin
-  const email = user?.email
-  const name = user?.name
   useEffect(() => {
     if (!id) {
       try {
@@ -35,13 +31,13 @@ export function Analytics({ user }: { user: AnalyticsUser | null }) {
             return
           }
           if (posthog.has_opted_out_capturing()) posthog.opt_in_capturing()
-          posthog.identify(id, { admin, ...(email ? { email } : {}), ...(name ? { name } : {}) })
+          posthog.identify(id)
         } catch {}
       })
       .catch(() => {})
     return () => {
       cancelled = true
     }
-  }, [id, admin, email, name])
+  }, [id])
   return null
 }

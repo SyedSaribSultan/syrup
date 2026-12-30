@@ -2,6 +2,8 @@
 
 A coding agent in your browser, powered by whatever API keys you already have. Run it on your own machine (this README), or use the hosted version at **https://syrup.syedsarib.com** (sign in with Google; see [docs/PLAN.md](docs/PLAN.md)).
 
+The hosted version does not take new accounts at the moment. Existing accounts work as before.
+
 No subscription. No single vendor. Start with free models that need no key, then bring keys from NVIDIA, OpenRouter, Mistral, Z.ai, Google AI Studio, or any of 200+ providers. syrup routes work across your keys, fails over when a free tier hits its limit, tracks every token, and shows you exactly what each session cost.
 
 ## What you get
