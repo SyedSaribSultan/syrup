@@ -57,8 +57,6 @@ export const { handlers, auth, signIn, signOut } = NextAuth(async () => {
         const [existing] = await pg().select({ blockedAt: pgSchema.users.blockedAt, deletedAt: pgSchema.users.deletedAt }).from(pgSchema.users).where(eq(pgSchema.users.email, email))
         if (existing?.blockedAt) return "/signin?error=blocked"
         if (existing?.deletedAt) return "/signin?error=deleted"
-        // No new accounts at the moment. Existing ones sign in as before.
-        if (!existing) return "/signin?error=closed"
         return true
       },
     },
