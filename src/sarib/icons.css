@@ -59,8 +59,10 @@
   .s-icon[data-icon="mouse-pointer-2"] { -webkit-mask-image: url("icons/mouse-pointer-2.svg"); mask-image: url("icons/mouse-pointer-2.svg"); }
   .s-icon[data-icon="panel-close"] { -webkit-mask-image: url("icons/panel-close.svg"); mask-image: url("icons/panel-close.svg"); }
   .s-icon[data-icon="panel-open"] { -webkit-mask-image: url("icons/panel-open.svg"); mask-image: url("icons/panel-open.svg"); }
+  .s-icon[data-icon="pause"] { -webkit-mask-image: url("icons/pause.svg"); mask-image: url("icons/pause.svg"); }
   .s-icon[data-icon="play"] { -webkit-mask-image: url("icons/play.svg"); mask-image: url("icons/play.svg"); }
   .s-icon[data-icon="plus"] { -webkit-mask-image: url("icons/plus.svg"); mask-image: url("icons/plus.svg"); }
+  .s-icon[data-icon="redo"] { -webkit-mask-image: url("icons/redo.svg"); mask-image: url("icons/redo.svg"); }
   .s-icon[data-icon="refresh-cw"] { -webkit-mask-image: url("icons/refresh-cw.svg"); mask-image: url("icons/refresh-cw.svg"); }
   .s-icon[data-icon="retry"] { -webkit-mask-image: url("icons/retry.svg"); mask-image: url("icons/retry.svg"); }
   .s-icon[data-icon="rubiks-cube"] { -webkit-mask-image: url("icons/rubiks-cube.svg"); mask-image: url("icons/rubiks-cube.svg"); }
@@ -75,6 +77,7 @@
   .s-icon[data-icon="trash-2"] { -webkit-mask-image: url("icons/trash-2.svg"); mask-image: url("icons/trash-2.svg"); }
   .s-icon[data-icon="triangle-alert"] { -webkit-mask-image: url("icons/triangle-alert.svg"); mask-image: url("icons/triangle-alert.svg"); }
   .s-icon[data-icon="twitter"] { -webkit-mask-image: url("icons/twitter.svg"); mask-image: url("icons/twitter.svg"); }
+  .s-icon[data-icon="undo"] { -webkit-mask-image: url("icons/undo.svg"); mask-image: url("icons/undo.svg"); }
   .s-icon[data-icon="upload"] { -webkit-mask-image: url("icons/upload.svg"); mask-image: url("icons/upload.svg"); }
   .s-icon[data-icon="user"] { -webkit-mask-image: url("icons/user.svg"); mask-image: url("icons/user.svg"); }
   .s-icon[data-icon="wallet"] { -webkit-mask-image: url("icons/wallet.svg"); mask-image: url("icons/wallet.svg"); }
