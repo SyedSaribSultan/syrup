@@ -39,7 +39,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@neondatabase/serverless": "^1.2.0",
     "@opencode-ai/sdk": "^1.19.4",
-    "@vercel/sandbox": "^3.9.0",
+    "@vercel/sandbox": "^5.4.1",
     "dompurify": "3.5.2",
     "drizzle-orm": "^0.45.4",
     "katex": "0.19.1",
